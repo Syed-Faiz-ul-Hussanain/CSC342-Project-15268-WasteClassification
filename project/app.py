@@ -1,10 +1,11 @@
-import os
-os.chdir(os.path.dirname(os.path.abspath(__file__)))
+
 import json
 import numpy as np
 import streamlit as st
 import tensorflow as tf
 from PIL import Image, ImageOps
+import os
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
 
 st.set_page_config(page_title="Waste Classification", page_icon="♻️")
 
